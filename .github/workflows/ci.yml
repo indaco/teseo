@@ -46,7 +46,7 @@ jobs:
         run: go mod verify
 
       - name: Install just
-        uses: taiki-e/install-action@v2.88.0
+        uses: taiki-e/install-action@v2.90.11
         with:
           tool: just
 
@@ -97,7 +97,7 @@ jobs:
         run: go mod verify
 
       - name: Install just
-        uses: taiki-e/install-action@v2.88.0
+        uses: taiki-e/install-action@v2.90.11
         with:
           tool: just
 
@@ -131,7 +131,7 @@ jobs:
         run: go mod verify
 
       - name: Install just
-        uses: taiki-e/install-action@v2.88.0
+        uses: taiki-e/install-action@v2.90.11
         with:
           tool: just
 
