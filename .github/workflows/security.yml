@@ -50,7 +50,7 @@ jobs:
         run: go mod verify
 
       - name: Install just
-        uses: taiki-e/install-action@v2.90.11
+        uses: taiki-e/install-action@v2.91.12
         with:
           tool: just
 
